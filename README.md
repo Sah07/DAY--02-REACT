@@ -1,0 +1,2 @@
+# DAY -02 REACT
+I worked on integrating the backend database with the frontend by storing and fetching data using AJAX requests , used CoreUI components to display the data in a structured and responsive way, improving the overall dashboard design and user experience Integrated the Farmer Registration form by adding required field indicators (*) and implementing validation for the Farmer Name field. Added error highlighting and messages to improve user experience and ensure proper data entry in the agriculture management system.
